@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <DefaultItemExcludes>$(DefaultItemExcludes);**\bin\**;**\obj\**;**\artifacts\**;_git_metadata_backup\**;**\_git_metadata_backup\**</DefaultItemExcludes>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>ScanPay.ClassServices</AssemblyName>
+    <RootNamespace>ScanPay.ClassServices</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="PlatformLibrary\**" />
+    <EmbeddedResource Remove="PlatformLibrary\**" />
+    <None Remove="PlatformLibrary\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove=".gitattributes" />
+    <None Remove=".gitignore" />
+    <None Remove=".gitmodules" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\PlatformLibrary\ClassModel\ClassModel.csproj" />
+    <ProjectReference Include="..\..\PlatformLibrary\DataModel\DataModel.csproj" />
+    <ProjectReference Include="..\..\PlatformLibrary\OrganizationModel\OrganizationModel.csproj" />
+    <ProjectReference Include="..\..\PlatformLibrary\PaymentModel\PaymentModel.csproj" />
+    <ProjectReference Include="..\..\PlatformLibrary\PromoCodeModel\PromoCodeModel.csproj" />
+    <ProjectReference Include="..\..\PlatformLibrary\TransportationModel\TransportationModel.csproj" />
+    <ProjectReference Include="..\..\PlatformLibrary\UtilityModel\UtilityModel.csproj" />
+  </ItemGroup>
+
+</Project>

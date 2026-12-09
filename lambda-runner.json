@@ -1,0 +1,27 @@
+{
+  "SourceRepositories": [
+    ".",
+    "..\\PlatformLibrary"
+  ],
+  "Lambdas": [
+    "ClassAPICheckout",
+    "ClassAPIClassSchedule",
+    "ClassAPICloseClass",
+    "ClassAPICreateClass",
+    "ClassAPIGetAttendees",
+    "ClassAPIGetAvailability",
+    "ClassAPIGetClass",
+    "ClassAPIGetClasses",
+    "ClassAPIGetEnrolledSessions",
+    "ClassAPIGetEnrollmentDashboardInfo",
+    "ClassAPIGetPromoCodeUsage",
+    "ClassAPIGetSignedupClassInfo",
+    "ClassAPIGetSignupOrder",
+    "ClassAPIGetSignupOrderInfo",
+    "ClassAPIGetSignupOrders",
+    "ClassAPIRemoveClass",
+    "ClassAPIUpdateClass",
+    "ClassAPIUpdateSignedupClassInfo",
+    "ClassAPIUpdateSignupOrder"
+  ]
+}
