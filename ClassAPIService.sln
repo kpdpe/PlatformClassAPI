@@ -34,6 +34,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GetSignupOrders", "ClassAPI
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemoveClass", "ClassAPIRemoveClass\RemoveClass.csproj", "{46526FD3-E654-480A-B1BE-1D566E6A998C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SendCompleteOrderEmail", "ClassAPISendCompleteOrderEmail\SendCompleteOrderEmail.csproj", "{8C7563D8-2DDA-47C3-A210-64BCCD58A35D}"
+EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassService", "ClassAPIService\ClassService.csproj", "{BACB4E5E-5F49-4EA6-AF27-B6CE042DDB4B}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UpdateClass", "ClassAPIUpdateClass\UpdateClass.csproj", "{10092CEF-22A9-4C1B-A1AC-E3954508FE4C}"
@@ -126,6 +128,10 @@ Global
 		{46526FD3-E654-480A-B1BE-1D566E6A998C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{46526FD3-E654-480A-B1BE-1D566E6A998C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{46526FD3-E654-480A-B1BE-1D566E6A998C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8C7563D8-2DDA-47C3-A210-64BCCD58A35D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8C7563D8-2DDA-47C3-A210-64BCCD58A35D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8C7563D8-2DDA-47C3-A210-64BCCD58A35D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8C7563D8-2DDA-47C3-A210-64BCCD58A35D}.Release|Any CPU.Build.0 = Release|Any CPU
 		{BACB4E5E-5F49-4EA6-AF27-B6CE042DDB4B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{BACB4E5E-5F49-4EA6-AF27-B6CE042DDB4B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{BACB4E5E-5F49-4EA6-AF27-B6CE042DDB4B}.Release|Any CPU.ActiveCfg = Release|Any CPU

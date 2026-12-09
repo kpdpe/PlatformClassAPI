@@ -20,6 +20,7 @@
     "ClassAPIGetSignupOrderInfo",
     "ClassAPIGetSignupOrders",
     "ClassAPIRemoveClass",
+    "ClassAPISendCompleteOrderEmail",
     "ClassAPIUpdateClass",
     "ClassAPIUpdateSignedupClassInfo",
     "ClassAPIUpdateSignupOrder"
