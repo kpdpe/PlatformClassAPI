@@ -164,7 +164,6 @@ namespace ScanPay.ClassServices
                 }
 
                 string orderID = FormatValue.NewID();
-                var orderItemIDs = new List<string>();
                 decimal totalOrderCost = 0;
                 decimal totalDiscount = 0;
 
@@ -265,7 +264,6 @@ namespace ScanPay.ClassServices
                     }
 
                     await DbCRUD<SignupOrderItemDb>.CreateAsync(orderItemDb, _context);
-                    orderItemIDs.Add(orderItemID);
 
                     totalOrderCost += orderItemDb.Amount;
                     totalDiscount += itemDiscountAmount;
@@ -275,7 +273,6 @@ namespace ScanPay.ClassServices
                 {
                     Email = email,
                     SignupOrderID = orderID,
-                    SignupOrderItemIDs = orderItemIDs,
                     PayeeAccountID = _accountID,
                     PayerAccountID = payerAccountID,
                     CreateDate = DateTime.UtcNow,

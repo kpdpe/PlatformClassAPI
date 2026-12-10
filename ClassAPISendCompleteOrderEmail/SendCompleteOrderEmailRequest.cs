@@ -8,7 +8,7 @@ namespace ScanPay.Lambda.SendCompleteOrderEmail
     /// AccountID is the organization's owning account (PayeeAccountID — the same
     /// value the GET orders route supplies); OrganizationID comes from the path.
     /// </summary>
-    public class SendCompleteOrderEmailRequest
+    public class SendCompleteOrderEmailRequest : LambdaRequest
     {
         [JsonProperty("account_id")]
         public string AccountID { get; set; } = DefaultValue.EMPTY_STRING;
